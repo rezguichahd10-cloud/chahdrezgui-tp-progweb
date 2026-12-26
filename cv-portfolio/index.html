@@ -1,1 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CV et portfolio de Chahd Rezgui, étudiante en Business Intelligence à l’ESEN, passionnée par la Data Science.">
+    <title>Chahd Rezgui – CV et portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <div class="page">
 
+        <!-- ===== Colonne latérale : identité et navigation ===== -->
+        <header class="profil" id="haut">
+            <img class="profil__photo" src="images/photo.jpg" alt="Photo de Chahd Rezgui" width="300" height="300">
+            <h1 class="profil__nom">Chahd<br>Rezgui</h1>
+            <p class="profil__titre">Étudiante en Business Intelligence · Future Data Scientist</p>
+
+            <nav class="navigation" aria-label="Sections du CV">
+                <ul>
+                    <li><a href="#presentation">Présentation</a></li>
+                    <li><a href="#formation">Formation</a></li>
+                    <li><a href="#experiences">Expériences</a></li>
+                    <li><a href="#competences">Compétences</a></li>
+                    <li><a href="#projets">Projets</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button type="button" id="boutonTheme" class="theme" aria-pressed="false">
+                <span id="texteTheme">Mode sombre</span>
+            </button>
+        </header>
+
+        <main class="contenu">
+
+            <!-- ===== Présentation ===== -->
+            <section id="presentation" aria-labelledby="titre-presentation">
+                <h2 id="titre-presentation"><span class="numero">01</span> Présentation</h2>
+                <p class="accroche">Apprendre, analyser, innover : je veux transformer les données en décisions <em>efficaces</em>.</p>
+                <p>Étudiante en deuxième année de Licence en Informatique de Gestion, spécialité
+                   Business Intelligence, à l'ESEN. Je m'intéresse à la <strong>Data Science</strong>
+                   et à l'analyse de données. Je suis analytique, curieuse et collaborative.</p>
+                <p>Mon objectif : devenir Data Scientist. Cette année, je veux renforcer Python et SQL,
+                   découvrir le Machine Learning et atteindre le niveau B2 en anglais.</p>
+                <p>
+                    <a class="lien-bouton" href="#projets">Voir mes projets</a>
+                    <a class="lien-bouton lien-bouton--clair" href="#contact">Me contacter</a>
+                </p>
+            </section>
+
+            <!-- ===== Formation ===== -->
+            <section id="formation" aria-labelledby="titre-formation">
+                <h2 id="titre-formation"><span class="numero">02</span> Formation</h2>
+                <ol class="chronologie">
+                    <li>
+                        <article>
+                            <p class="date">2025 – aujourd'hui</p>
+                            <h3>Licence en Informatique de Gestion – Business Intelligence</h3>
+                            <p class="lieu">École Supérieure de l'Économie Numérique (ESEN), La Manouba</p>
+                            <p>Algorithmique, Python, C, Java, SQL, HTML/CSS, statistiques, systèmes et réseaux.</p>
+                        </article>
+                    </li>
+                    <li>
+                        <article>
+                            <p class="date">2025</p>
+                            <h3>Baccalauréat – Sciences expérimentales</h3>
+                            <p class="lieu">Tunisie</p>
+                            <p>Mathématiques, physique et SVT.</p>
+                        </article>
+                    </li>
+                    <li>
+                        <article>
+                            <p class="date">Formation complémentaire</p>
+                            <h3>Anglais – niveau B1</h3>
+                            <p class="lieu">British Council</p>
+                            <p>Vocabulaire, grammaire et communication en anglais.</p>
+                        </article>
+                    </li>
+                </ol>
+            </section>
+
+            <!-- ===== Expériences ===== -->
+            <section id="experiences" aria-labelledby="titre-experiences">
+                <h2 id="titre-experiences"><span class="numero">03</span> Expériences et projets</h2>
+                <ol class="chronologie">
+                    <li>
+                        <article>
+                            <p class="date">25 novembre 2026</p>
+                            <h3>ESENet Talent Fair, 8e édition – « Data Alchimie »</h3>
+                            <p class="lieu">ESEN</p>
+                            <p>Découverte des entreprises et des banques, et des liens entre l'université et le monde professionnel.</p>
+                        </article>
+                    </li>
+                    <li>
+                        <article>
+                            <p class="date">2025 – aujourd'hui</p>
+                            <h3>Travaux et projets académiques</h3>
+                            <p class="lieu">ESEN La Manouba</p>
+                            <p>Exercices pratiques réalisés pendant ma licence, dont des mini-projets web.</p>
+                        </article>
+                    </li>
+                </ol>
+            </section>
+
+            <!-- ===== Compétences ===== -->
+            <section id="competences" aria-labelledby="titre-competences">
+                <h2 id="titre-competences"><span class="numero">04</span> Compétences</h2>
+                <ul class="competences">
+                    <li>
+                        <div class="competence__ligne"><span>Python</span><span class="pourcentage">En progression</span></div>
+                        <div class="barre"><span class="barre__remplie" data-niveau="60"></span></div>
+                    </li>
+                    <li>
+                        <div class="competence__ligne"><span>SQL et bases de données</span><span class="pourcentage">Bonnes bases</span></div>
+                        <div class="barre"><span class="barre__remplie" data-niveau="70"></span></div>
+                    </li>
+                    <li>
+                        <div class="competence__ligne"><span>Analyse de données et statistiques</span><span class="pourcentage">En progression</span></div>
+                        <div class="barre"><span class="barre__remplie" data-niveau="60"></span></div>
+                    </li>
+                    <li>
+                        <div class="competence__ligne"><span>Algorithmique, C et Java</span><span class="pourcentage">Bases</span></div>
+                        <div class="barre"><span class="barre__remplie" data-niveau="55"></span></div>
+                    </li>
+                    <li>
+                        <div class="competence__ligne"><span>HTML et CSS</span><span class="pourcentage">Bases</span></div>
+                        <div class="barre"><span class="barre__remplie" data-niveau="60"></span></div>
+                    </li>
+                    <li>
+                        <div class="competence__ligne"><span>Machine Learning</span><span class="pourcentage">Débutante</span></div>
+                        <div class="barre"><span class="barre__remplie" data-niveau="25"></span></div>
+                    </li>
+                </ul>
+                <p class="langues"><strong>Langues :</strong> arabe (langue maternelle) · français · anglais (B1, objectif B2)</p>
+            </section>
+
+            <!-- ===== Projets ===== -->
+            <section id="projets" aria-labelledby="titre-projets">
+                <h2 id="titre-projets"><span class="numero">05</span> Projets</h2>
+                <div class="projets">
+                    <article class="projet">
+                        <h3>Restaurant « Le Jasmin »</h3>
+                        <p>Site vitrine avec menu hamburger et formulaire de réservation validé.</p>
+                        <p class="etiquettes"><span>HTML</span><span>CSS Grid</span><span>JS</span></p>
+                        <a href="../restaurant/">Voir le projet →</a>
+                    </article>
+                    <article class="projet">
+                        <h3>Convertisseur d'unités</h3>
+                        <p>Longueur, masse, température et devises, avec gestion des erreurs.</p>
+                        <p class="etiquettes"><span>HTML</span><span>CSS</span><span>JS</span></p>
+                        <a href="../convertisseur/">Voir le projet →</a>
+                    </article>
+                    <article class="projet">
+                        <h3>To-Do List</h3>
+                        <p>Gestion de tâches sauvegardées dans le localStorage.</p>
+                        <p class="etiquettes"><span>HTML</span><span>CSS</span><span>localStorage</span></p>
+                        <a href="../todo-list/">Voir le projet →</a>
+                    </article>
+                    <article class="projet">
+                        <h3>Pierre-Feuille-Ciseaux</h3>
+                        <p>Jeu contre l'ordinateur avec scores et bouton de réinitialisation.</p>
+                        <p class="etiquettes"><span>HTML</span><span>CSS</span><span>JS</span></p>
+                        <a href="../pierre-feuille-ciseaux/">Voir le projet →</a>
+                    </article>
+                </div>
+            </section>
+
+            <!-- ===== Contact ===== -->
+            <section id="contact" aria-labelledby="titre-contact">
+                <h2 id="titre-contact"><span class="numero">06</span> Contact</h2>
+                <div class="contact">
+                    <form id="formContact" novalidate>
+                        <div class="champ">
+                            <label for="nom">Nom</label>
+                            <input type="text" id="nom" placeholder="Votre nom" autocomplete="name" aria-describedby="erreurNom">
+                            <span id="erreurNom" class="erreur"></span>
+                        </div>
+                        <div class="champ">
+                            <label for="email">Adresse e-mail</label>
+                            <input type="email" id="email" placeholder="exemple@site.com" autocomplete="email" aria-describedby="erreurEmail">
+                            <span id="erreurEmail" class="erreur"></span>
+                        </div>
+                        <div class="champ">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" placeholder="Bonjour, je vous écris au sujet de…" aria-describedby="erreurMessage"></textarea>
+                            <span id="erreurMessage" class="erreur"></span>
+                        </div>
+                        <button type="submit" class="lien-bouton">Envoyer</button>
+                        <p id="confirmation" class="confirmation" role="status"></p>
+                    </form>
+
+                    <aside class="coordonnees" aria-label="Coordonnées">
+                        <h3>Coordonnées</h3>
+                        <ul>
+                            <li><a href="https://github.com/rezguichahd10-cloud" target="_blank" rel="noopener noreferrer">github.com/rezguichahd10-cloud</a></li>
+                            <li>Tunisie</li>
+                        </ul>
+                    </aside>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer class="pied">
+        <p>© 2026 Chahd Rezgui · HTML, CSS et JavaScript natifs · TP Programmation Web, ESEN</p>
+    </footer>
+
+    <button type="button" id="boutonHaut" class="retour-haut" aria-label="Retour en haut de la page">↑</button>
+</body>
+</html>
