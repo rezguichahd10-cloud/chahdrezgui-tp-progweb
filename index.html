@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chahd Rezgui – Mes projets web</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI",system-ui,sans-serif;background:#4a0f22 linear-gradient(135deg,#4a0f22 0%,#3d1454 50%,#0f1b3d 100%) fixed;color:#fff4f6;line-height:1.5;min-height:100vh}
+.boite{max-width:940px;margin:auto}
+header{padding:3.5rem 1.25rem 2rem;text-align:center}
+header img{width:140px;height:140px;border-radius:50%;object-fit:cover;border:4px solid #b9a7ff;margin-bottom:1rem}
+h1{font-size:clamp(2.2rem,7vw,3.5rem);line-height:1.1}
+header p{margin-top:.6rem;color:#e8c3cc}
+main{padding:1rem 1.25rem 2rem}
+h2{text-align:center;font-weight:500;margin-bottom:1.5rem}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:1.25rem}
+nav a{width:280px;padding:1.75rem 1.25rem;text-align:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-top:6px solid var(--c);border-radius:18px;color:inherit;text-decoration:none;transition:transform .2s,background .2s}
+nav a:hover{transform:translateY(-6px);filter:brightness(1.07)}
+nav a:focus-visible{outline:3px solid #fff4f6;outline-offset:3px}
+nav span{display:block;font-size:3rem;margin-bottom:.5rem}
+strong{display:block;font-size:1.15rem}
+footer{text-align:center;padding:1.5rem;font-size:.9rem;color:#e8c3cc}
+@media(prefers-reduced-motion:reduce){nav a{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="boite">
+  <img src="cv-portfolio/images/photo.jpg" alt="Photo de Chahd Rezgui">
+  <h1>Chahd Rezgui</h1>
+  <p>École Supérieure d’Économie Numérique (ESEN)<br>Étudiante en Business Intelligence</p>
+</div></header>
+<main><div class="boite">
+  <h2>Mes projets web</h2>
+  <nav>
+    <a style="--c:#6ea8ff" href="cv-portfolio/index.html"><span aria-hidden="true">👩‍💻</span><strong>CV et portfolio</strong>Mon parcours et mes compétences</a>
+    <a style="--c:#b98cff" href="convertisseur/index.html"><span aria-hidden="true">💱</span><strong>Convertisseur</strong>Unités et devises</a>
+    <a style="--c:#ff9466" href="restaurant/index.html"><span aria-hidden="true">🍽️</span><strong>Restaurant Le Jasmin</strong>Cuisine tunisienne</a>
+    <a style="--c:#4fd6bd" href="pierre-feuille-ciseaux/index.html"><span aria-hidden="true">✂️</span><strong>Pierre – Feuille – Ciseaux</strong>Jeu contre l’ordinateur</a>
+    <a style="--c:#ff86bd" href="todo-list/index.html"><span aria-hidden="true">✅</span><strong>To-Do List</strong>Gestion de mes tâches</a>
+  </nav>
+</div></main>
+<footer>TP Programmation Web, ESEN, 2026</footer>
+</body>
+</html>

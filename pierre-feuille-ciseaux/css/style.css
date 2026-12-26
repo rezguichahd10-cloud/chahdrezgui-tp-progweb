@@ -1,0 +1,346 @@
+/* ==========================================================
+   Pierre – Feuille – Ciseaux
+   Feuille de style unique du projet
+   Thème : "arcade" (fond sombre, couleurs néon)
+   ========================================================== */
+
+/* ---------- Variables (couleurs et polices) ---------- */
+:root {
+    --couleur-fond: #0b1020;         /* fond de la page : bleu nuit */
+    --couleur-carte: #18213b;        /* fond des cartes */
+    --couleur-carte-claire: #222d4d; /* fond des petits blocs (scores) */
+    --couleur-texte: #e5e9f5;        /* texte principal */
+    --couleur-principale: #22d3ee;   /* cyan : titres, scores */
+    --couleur-pierre: #fb923c;       /* orange : bouton pierre */
+    --couleur-feuille: #22d3ee;      /* cyan : bouton feuille */
+    --couleur-ciseaux: #f472b6;      /* rose : bouton ciseaux */
+    --couleur-gagne: #4ade80;        /* vert clair : manche gagnée */
+    --couleur-perdu: #f87171;        /* rouge clair : manche perdue */
+    --couleur-egalite: #fde047;      /* jaune : égalité */
+    --police-titre: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+    --police-texte: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+/* ---------- Base ---------- */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: var(--police-texte);
+    font-size: 1rem;
+    line-height: 1.5;
+    color: var(--couleur-texte);
+    background-color: var(--couleur-fond);
+    background-image: radial-gradient(circle at top, #1b2a55 0%, var(--couleur-fond) 55%);
+    background-attachment: fixed;
+}
+
+h1, h2, h3 {
+    margin: 0 0 0.5rem;
+    font-family: var(--police-titre);
+    line-height: 1.2;
+}
+
+/* ---------- En-tête et pied de page ---------- */
+header {
+    padding: 1.75rem 1rem;
+    text-align: center;
+    background-color: #0f1731;
+    border-bottom: 3px solid var(--couleur-principale);
+    box-shadow: 0 4px 20px rgba(34, 211, 238, 0.25);
+}
+
+header h1 {
+    font-size: 2rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--couleur-principale);
+    text-shadow: 0 0 12px rgba(34, 211, 238, 0.6);
+}
+
+header p {
+    margin: 0;
+}
+
+footer {
+    padding: 1rem;
+    text-align: center;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* ---------- Mise en page générale ---------- */
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    max-width: 62rem;
+    margin: 1.5rem auto;
+    padding: 0 1rem;
+}
+
+.zone {
+    padding: 1.25rem;
+    background-color: var(--couleur-carte);
+    border: 1px solid #2f3d66;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+}
+
+.zone h2 {
+    font-size: 1.2rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--couleur-principale);
+}
+
+/* ---------- Scores (Grid) ---------- */
+#scores {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+#scores h2 {
+    grid-column: 1 / -1;   /* le titre occupe les deux colonnes */
+    margin-bottom: 0;
+}
+
+.carte-score {
+    padding: 1rem;
+    text-align: center;
+    background-color: var(--couleur-carte-claire);
+    border-radius: 0.5rem;
+}
+
+.carte-score h3 {
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.score {
+    margin: 0;
+    font-family: "Courier New", monospace;   /* chiffres façon compteur d'arcade */
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: var(--couleur-principale);
+    text-shadow: 0 0 10px rgba(34, 211, 238, 0.5);
+}
+
+/* ---------- Boutons de choix ---------- */
+.choix {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.75rem;
+}
+
+.bouton-choix {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0.75rem 0.25rem;
+    font-family: var(--police-titre);
+    font-size: 1rem;
+    font-weight: bold;
+    color: #0b1020;                       /* texte sombre sur couleur vive */
+    background-color: var(--couleur-principale);
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Une couleur par bouton : sélecteur d'attribut sur la valeur */
+.bouton-choix[value="pierre"] {
+    background-color: var(--couleur-pierre);
+}
+
+.bouton-choix[value="feuille"] {
+    background-color: var(--couleur-feuille);
+}
+
+.bouton-choix[value="ciseaux"] {
+    background-color: var(--couleur-ciseaux);
+}
+
+.bouton-choix .icone {
+    font-size: 2.5rem;
+}
+
+.bouton-choix:hover {
+    transform: translateY(-5px) rotate(-2deg);
+    box-shadow: 0 8px 18px rgba(255, 255, 255, 0.25);
+}
+
+.bouton-choix:focus,
+.bouton-rejouer:focus {
+    outline: 3px solid #ffffff;
+    outline-offset: 3px;
+}
+
+/* Boutons désactivés (partie terminée) */
+.bouton-choix:disabled {
+    color: #94a3b8;
+    background-color: #334163;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* ---------- Résultat de la manche ---------- */
+.duel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin: 0.5rem 0;
+}
+
+.icone-duel {
+    font-size: 3.5rem;
+}
+
+.vs {
+    font-family: "Courier New", monospace;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: var(--couleur-ciseaux);
+}
+
+.message {
+    margin: 0.5rem 0 1rem;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* Couleurs du message selon le résultat (classes ajoutées par le JavaScript) */
+.message.gagne {
+    color: var(--couleur-gagne);
+}
+
+.message.perdu {
+    color: var(--couleur-perdu);
+}
+
+.message.egalite {
+    color: var(--couleur-egalite);
+}
+
+.bouton-rejouer {
+    display: block;
+    margin: 0 auto;
+    padding: 0.6rem 2rem;
+    font-family: var(--police-titre);
+    font-size: 1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--couleur-principale);
+    background-color: transparent;
+    border: 2px solid var(--couleur-principale);
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s, transform 0.2s;
+}
+
+.bouton-rejouer:hover {
+    color: #0b1020;
+    background-color: var(--couleur-principale);
+    transform: scale(1.05);
+}
+
+/* ---------- Historique ---------- */
+#historique {
+    grid-column: 1 / -1;   /* occupe toute la largeur */
+}
+
+#listeHistorique {
+    margin: 0;
+    padding-left: 1.5rem;
+}
+
+#listeHistorique li {
+    padding: 0.25rem 0;
+    animation: apparition 0.4s ease-out;
+}
+
+#listeHistorique li.gagne {
+    color: var(--couleur-gagne);
+}
+
+#listeHistorique li.perdu {
+    color: var(--couleur-perdu);
+}
+
+#listeHistorique li.egalite {
+    color: var(--couleur-egalite);
+}
+
+/* ---------- Animations ---------- */
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: translateX(-15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes rebond {
+    0%   { transform: scale(1); }
+    50%  { transform: scale(1.5); }
+    100% { transform: scale(1); }
+}
+
+/* Classes ajoutées puis retirées par le JavaScript à chaque manche */
+.anime-rebond {
+    animation: rebond 0.4s ease-out;
+}
+
+.anime-apparition {
+    animation: apparition 0.4s ease-out;
+}
+
+/* ---------- Responsive : tablette ---------- */
+@media (max-width: 768px) {
+    main {
+        grid-template-columns: 1fr;   /* une seule colonne */
+    }
+
+    #historique {
+        grid-column: auto;
+    }
+
+    .score {
+        font-size: 2.8rem;
+    }
+}
+
+/* ---------- Responsive : mobile ---------- */
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.4rem;
+    }
+
+    .bouton-choix .icone {
+        font-size: 2rem;
+    }
+
+    .bouton-choix {
+        font-size: 0.85rem;
+    }
+
+    .icone-duel {
+        font-size: 2.8rem;
+    }
+}
